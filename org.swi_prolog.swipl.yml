@@ -15,6 +15,7 @@ finish-args:
   - --share=network
   - --filesystem=host
   - --device=dri
+  - --device-if=all:!has-input-device
 
 modules:
   - name: libyaml
