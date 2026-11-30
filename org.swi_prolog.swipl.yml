@@ -16,6 +16,7 @@ finish-args:
   - --filesystem=host
   - --device=dri
   - --device-if=all:!has-input-device
+  - --device=input
 
 modules:
   - name: libyaml
